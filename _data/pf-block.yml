@@ -2,7 +2,7 @@ section:
   - title: 'Debrief <span>app</span>'
     id-nav: 'debrief'
     img_first: false
-    image: ../assets/images/debrief-app.jpg
+    image: /assets/images/debrief-app.jpg
     image_id: pf-section-img-1
     image_x: '-70'
     image_y: '0'
@@ -16,7 +16,7 @@ section:
   - title: 'SubTrack90 <span>app</span>'
     id-nav: 'subtrack90'
     img_first: true
-    image: ../assets/images/SubTrack90.png
+    image: /assets/images/SubTrack90.png
     image_id: pf-section-img-2
     image_x: '-300'
     image_y: '-100'
@@ -31,7 +31,7 @@ section:
   - title: 'Serge<span>wargame</span>'
     id-nav: 'serge'
     img_first: false
-    image: ../assets/images/Serge.png
+    image: /assets/images/Serge.png
     image_id: pf-section-img-5
     image_x: '-160'
     image_y: '10'
@@ -49,7 +49,7 @@ section:
   - title: 'Pepys<span>app</span>'
     id-nav: 'pepys'
     img_first: true
-    image: ../assets/images/Samuel_Pepys_transparent.svg
+    image: /assets/images/Samuel_Pepys_transparent.svg
     image_id: pf-section-img-6
     image_x: '20'
     image_y: '10'
@@ -66,7 +66,7 @@ section:
   - title: 'Fleet Narrative <span>tool</span>'
     id-nav: 'flnt'
     img_first: false
-    image: ../assets/images/feet-narrative-tool.jpg
+    image: /assets/images/feet-narrative-tool.jpg
     image_id: pf-section-img-3
     image_x: '-110'
     image_y: '0'
@@ -85,7 +85,7 @@ section:
   - title: 'Fleet Lessons Management<span>system</span>'
     id-nav: 'flms'
     img_first: true
-    image: ../assets/images/fleet-lessons-management-system.png
+    image: /assets/images/fleet-lessons-management-system.png
     image_id: pf-section-img-4
     image_x: '-70'
     image_y: '0'

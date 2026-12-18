@@ -1,8 +1,8 @@
 <div class="navbar-wrapper">
   <nav class="header-navbar navbar fixed-top navbar-light navbar-expand-md">
     <div class="container">
-      <a class="navbar-brand" href="/">
-          <img src="/assets/images/dbc_logo_shallow.png" srcset="/assets/images/dbc_logo_shallow@2x.png 2x" alt="Deep Blue C" class="img-fluid">
+      <a class="navbar-brand" href="{{ '/' | relative_url }}">
+          <img src="{{ '/assets/images/dbc_logo_shallow.png' | relative_url }}" srcset="{{ '/assets/images/dbc_logo_shallow@2x.png' | relative_url }} 2x" alt="Deep Blue C" class="img-fluid">
         </a>
         <button class="navbar-toggler header-navbar__toggler" type="button" data-toggle="collapse" data-target="#headerNavbar" aria-controls="headerNavbar" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
@@ -13,7 +13,7 @@
 
             {% for item in site.data.navigation.nav %}
               <div class="nav-item">
-                <a href="{{ item.link }}" id="{{ item.id }}"
+                <a href="{{ item.link | relative_url }}" id="{{ item.id }}"
                 {% if page.url == item.link %}style="color: #2E3690; font-weight: 500 ;" {% endif %} class="nav-link header-navbar__nav-link" >
                   {{ item.name }}
                 </a>
