@@ -1,0 +1,24 @@
+{%- comment -%}
+  One hexagonal tile in the home page "App Portfolio" grid.
+  Parameters: link, pattern_id (unique per page), image, image_x, image_y,
+  image_width, image_height (position the picture inside the hexagon),
+  bg_fill (colour shown on hover, or "none"), title, subtitle.
+{%- endcomment -%}
+<div class="col-6 col-md-4 mb-6 text-center">
+  <a href="{{ include.link | relative_url }}" class="pf-nav__link">
+    <svg class="pf-nav__item--bg" viewbox="0 0 267 307" version="1.1" xmlns="http://www.w3.org/2000/svg">
+      <path d="M136.515 3.065L261.45 75.6661C263.298 76.7401 264.435 78.7162 264.435 80.8538V226.146C264.435 228.284 263.298 230.26 261.45 231.334L136.515 303.935C134.651 305.018 132.349 305.018 130.485 303.935L5.55047 231.334C3.70231 230.26 2.56509 228.284 2.56509 226.146V80.8538C2.56509 78.7162 3.70231 76.7401 5.55047 75.6661L130.485 3.06501C132.349 1.98192 134.651 1.98191 136.515 3.065Z" stroke="#2E3690" stroke-width="4" fill="{{ include.bg_fill }}"/>
+    </svg>
+    <svg class="pf-nav__item" viewbox="0 0 267 307" version="1.1" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="{{ include.pattern_id }}" patternUnits="userSpaceOnUse" width="267" height="307">
+          <image xlink:href="{{ include.image | relative_url }}" x="{{ include.image_x | default: 0 }}" y="{{ include.image_y | default: 0 }}" width="{{ include.image_width }}" height="{{ include.image_height }}" />
+        </pattern>
+      </defs>
+      <polygon points="136.515 3.065, 261.450 75.666, 264.435 80.854, 264.435 226.146, 261.450 231.334, 136.515 303.935, 130.485 303.935, 5.550 231.334, 2.565 226.146, 2.565 80.854, 5.550 75.666, 130.485 3.065, 136.515 3.065" fill="url(#{{ include.pattern_id }})"/>
+      <path d="M136.515 3.065L261.45 75.6661C263.298 76.7401 264.435 78.7162 264.435 80.8538V226.146C264.435 228.284 263.298 230.26 261.45 231.334L136.515 303.935C134.651 305.018 132.349 305.018 130.485 303.935L5.55047 231.334C3.70231 230.26 2.56509 228.284 2.56509 226.146V80.8538C2.56509 78.7162 3.70231 76.7401 5.55047 75.6661L130.485 3.06501C132.349 1.98192 134.651 1.98191 136.515 3.065Z" stroke="#2E3690" stroke-width="4" fill="none"/>
+    </svg>
+    <h4 class="pf-nav__title title-4 mb-0 mt-2 mt-lg-4">{{ include.title }}</h4>
+    <h6 class="pf-nav__subtitle title-6">{{ include.subtitle }}</h6>
+  </a>
+</div>
