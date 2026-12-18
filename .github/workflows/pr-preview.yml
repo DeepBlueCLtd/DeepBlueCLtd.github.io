@@ -31,7 +31,9 @@ jobs:
       # preview folder makes the preview load this PR's own pages and assets.
       - name: Set baseurl to the preview folder
         if: github.event.action != 'closed'
-        run: sed -i -E "s#^baseurl:.*#baseurl: \"${PREVIEW_PATH%/}\"#" _config.yml
+        run: |
+          sed -i -E "s#^baseurl:.*#baseurl: \"${PREVIEW_PATH%/}\"#" _config.yml
+          grep "^baseurl:" _config.yml
 
       - name: Build with Jekyll
         if: github.event.action != 'closed'
