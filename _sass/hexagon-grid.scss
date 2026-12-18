@@ -264,19 +264,72 @@
         }
     }
     
-    // 2016 onwards: a repeating zig-zag. Odd items (gap-11) sit to the right,
-    // even items (gap-12) sit in the same column as gap-10.
+
+    // 2016 onwards repeats the layout of 2003-2014 (gap-1..8), shifted 53px right on desktop
+
     &__gap-11 {
-        margin-left: 38px;
+        margin-left: 34px;
         @include media-breakpoint-up (sm) {
             margin-left: 42px;
         }
         @include media-breakpoint-up (md) {
-            margin-left: 458px;
             margin-top: -150px;
+            margin-left: 444px;
         }
     }
+
     &__gap-12 {
+        margin-top: 1px;
+        margin-right: 21px;
+        
+        @include media-breakpoint-up (sm) {
+            margin-top: 2px;
+            margin-right: 22px;
+        }
+        @include media-breakpoint-up (md) {
+            margin-top: -149px;
+            margin-right: 91px;
+        }
+    }
+
+    &__gap-13 {
+        margin-left: 38px;
+        @include media-breakpoint-up (sm) {
+            margin-left: 42px;
+            margin-top: 2px;
+        }
+        @include media-breakpoint-up (md) {
+            margin-top: 2px;
+            margin-left: 251px;
+        }
+    }
+
+    &__gap-14 {
+        margin-right: 21px;
+        margin-top: 3px;
+        @include media-breakpoint-up (sm) {
+            margin-top: 2px;
+            margin-right: 22px;
+        }
+        @include media-breakpoint-up (md) {
+            margin-right: 102px;
+        }
+        
+    }
+
+    &__gap-15 {
+        margin-left: 38px;       
+        @include media-breakpoint-up (sm) {
+            margin-left: 42px; 
+        }
+        @include media-breakpoint-up (md) {
+            margin-left: 417px;
+            margin-top: -149px;
+        }
+        
+    }
+
+    &__gap-16 {
         margin-top: 1px;
         margin-right: 21px;
         @include media-breakpoint-up (sm) {
@@ -284,8 +337,35 @@
             margin-right: 22px;
         }
         @include media-breakpoint-up (md) {
-            margin-right: 77px;
-            margin-top: -150px;
+            margin-right: 116px;
+            margin-top: -149px;
         }
+       
+    }
+
+    &__gap-17 {
+        margin-left: 38px;
+        @include media-breakpoint-up (sm) {
+            margin-left: 42px;
+        }
+        @include media-breakpoint-up (md) {
+            margin-left: 226px;
+            margin-top: 0;
+        }
+        
+    }
+
+    &__gap-18 {
+        margin-top: 1px;
+        margin-right: 21px;
+        @include media-breakpoint-up (sm) {
+            margin-top: 2px;
+            margin-right: 22px;
+        }
+        @include media-breakpoint-up (md) {
+            margin-right: 133px;
+            margin-top: -1px;
+        }
+        
     }
 }
