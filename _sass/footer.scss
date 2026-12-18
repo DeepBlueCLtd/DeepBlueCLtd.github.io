@@ -28,6 +28,18 @@
   font-size: 0.8125rem;
   padding: 8px 24px;
   color: $black;
+  white-space: nowrap;
+}
+
+.footer-navbar__navlist .btn {
+  white-space: nowrap;
+}
+
+// Tablet widths: tighten link spacing so the footer links fit on one line
+@include media-breakpoint-only (md) {
+  .footer-navbar__nav-link {
+    padding: 8px 10px;
+  }
 }
 
 @include media-breakpoint-down (sm) {

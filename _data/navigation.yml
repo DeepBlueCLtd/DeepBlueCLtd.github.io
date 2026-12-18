@@ -11,3 +11,12 @@ nav:
     id: NavlinkSupport
 
 
+
+# Extra links shown in the footer only
+footer:
+  - name: Freelancing
+    link: /freelancing
+    id: FooterlinkFreelancing
+  - name: Code of Conduct
+    link: /code-of-conduct
+    id: FooterlinkCoc

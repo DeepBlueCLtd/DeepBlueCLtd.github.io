@@ -16,7 +16,8 @@
             </a>
           </div>
           <div class="footer-navbar__navlist  d-md-inline-flex align-items-center">
-            {% for item in site.data.navigation.nav %}
+            {% assign footer_links = site.data.navigation.nav | concat: site.data.navigation.footer %}
+            {% for item in footer_links %}
                 <a href="{{ item.link | relative_url }}" id="{{ item.id }}" class="text-center nav-link footer-navbar__nav-link" >
                   {{ item.name }}
                 </a>
