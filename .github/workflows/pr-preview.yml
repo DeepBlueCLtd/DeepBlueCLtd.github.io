@@ -24,8 +24,8 @@ jobs:
     env:
       PREVIEW_PATH: /pr-preview/pr-${{ github.event.pull_request.number }}/
     steps:
+      # Needed on close too: the removal step pushes to gh-pages from a git checkout.
       - uses: actions/checkout@v4
-        if: github.event.action != 'closed'
 
       - name: Build with Jekyll
         if: github.event.action != 'closed'
