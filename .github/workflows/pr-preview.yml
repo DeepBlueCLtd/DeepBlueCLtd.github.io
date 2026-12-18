@@ -1,0 +1,51 @@
+# Publishes each PR to https://deepbluecltd.github.io/pr-preview/pr-<number>/
+# and posts the link as a PR comment. The preview is removed when the PR is closed or merged.
+name: PR preview
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, closed]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: pr-preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    # Fork and Dependabot PRs get a read-only token, so they cannot push previews.
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    env:
+      PREVIEW_PATH: /pr-preview/pr-${{ github.event.pull_request.number }}/
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event.action != 'closed'
+
+      - name: Build with Jekyll
+        if: github.event.action != 'closed'
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      # The templates use root-relative links (e.g. /assets/css/styles.css). Point them
+      # at the preview folder so the preview shows this PR's assets, not the live site's.
+      - name: Rewrite root-relative links for preview path
+        if: github.event.action != 'closed'
+        run: |
+          sudo find _site -name '*.html' -exec sed -i -E \
+            "s#(href|src|srcset|action)=\"[[:space:]]*/([^/])#\1=\"${PREVIEW_PATH}\2#g" {} +
+
+      - name: Deploy or remove preview
+        uses: rossjrw/pr-preview-action@v1
+        with:
+          source-dir: ./_site/
+          preview-branch: gh-pages
+          umbrella-dir: pr-preview
+          qr-code: false
