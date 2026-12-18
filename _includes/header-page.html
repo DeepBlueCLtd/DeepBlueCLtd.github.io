@@ -8,9 +8,9 @@
         <div class="row">
           <div class="col-12 col-md-10 col-lg-7 col-xl-6">
             <p class="font-weight-light mt-2 lh-15 d-block mb-5 mt-0">{{ include.text }}
-              <a href="{{ include.link-url }}" class="primary-link">{{ include.link-text }} <span style="vertical-align: text-top;">{{ include.link-symbol }}</span>	</a>
+              <a href="{% assign u = include.link-url %}{% if u contains '/' %}{{ u | relative_url }}{% else %}{{ u }}{% endif %}" class="primary-link">{{ include.link-text }} <span style="vertical-align: text-top;">{{ include.link-symbol }}</span>	</a>
             </p>    
-            <a href="{{ include.btn-url }}" class="btn btn-lg btn-primary mb-6">
+            <a href="{% assign u = include.btn-url %}{% if u contains '/' %}{{ u | relative_url }}{% else %}{{ u }}{% endif %}" class="btn btn-lg btn-primary mb-6">
               {{ include.btn }}
             </a>
           </div>

@@ -1,7 +1,7 @@
 top:
   - title: 'Ian Mayo'
     subtitle: 'Director & Head of Engineering, since 2000 '
-    image: ../assets/images/ian_mayo.jpg
+    image: /assets/images/ian_mayo.jpg
     image_id: team-ian-mayo
     image_x: '-65'
     image_y: '-38'
@@ -14,7 +14,7 @@ top:
     team:
       - title: 'Saul Hidalgo'
         subtitle: 'Senior Java Developer since 2018'
-        image: ../assets/images/saul_hidalgo.jpg
+        image: /assets/images/saul_hidalgo.jpg
         image_id: team-saul-hidalgo
         image_x: '-20'
         image_y: '-10'
@@ -26,7 +26,7 @@ top:
       
       - title: 'Ayesha Abdulla'
         subtitle: 'Senior Java Developer since 2018'
-        image: ../assets/images/ayesha_abdulla.jpg
+        image: /assets/images/ayesha_abdulla.jpg
         image_id: team-ayesha-abdulla
         image_x: '-415'
         image_y: '-235'
@@ -38,7 +38,7 @@ top:
      
       - title: 'Helen Ayele'
         subtitle: 'QA specialist since 2018'
-        image: ../assets/images/helen_ayele.png
+        image: /assets/images/helen_ayele.png
         image_id: team-helen-ayele
         image_x: '-10'
         image_y: '5'
@@ -50,7 +50,7 @@ top:
 
       - title: 'Celine Lenoble'
         subtitle: 'UX Designer since 2019'
-        image: ../assets/images/celine_lenoble.jpg
+        image: /assets/images/celine_lenoble.jpg
         image_id: team-celine-lenoble
         image_x: '0'
         image_y: '-5'
@@ -63,7 +63,7 @@ top:
 
       - title: 'Rahib Maruf Iftekhar'
         subtitle: 'Business Strategy Consultant since 2014 '
-        image: ../assets/images/rahib_maruf_iftekhar.jpg
+        image: /assets/images/rahib_maruf_iftekhar.jpg
         image_id: team-rahib-maruf-iftekhar
         image_x: '-37'
         image_y: '-22'
@@ -78,7 +78,7 @@ top:
 
       - title: 'Yana Khlaponina'
         subtitle: 'Graphic Developer since 2018'
-        image: ../assets/images/yana_khlaponina.jpg
+        image: /assets/images/yana_khlaponina.jpg
         image_id: team-yana-khlaponina
         image_x: '-245'
         image_y: '-165'
@@ -90,7 +90,7 @@ top:
 
       - title: 'Dr. Robin Wilson'
         subtitle: 'Senior Python developer since 2020 '
-        image: ../assets/images/robin_wilson.png
+        image: /assets/images/robin_wilson.png
         image_id: team-robin-wilson
         image_x: '2'
         image_y: '0'
