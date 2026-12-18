@@ -264,4 +264,28 @@
         }
     }
     
+    // 2016 onwards: a repeating zig-zag. Odd items (gap-11) sit to the right,
+    // even items (gap-12) sit in the same column as gap-10.
+    &__gap-11 {
+        margin-left: 38px;
+        @include media-breakpoint-up (sm) {
+            margin-left: 42px;
+        }
+        @include media-breakpoint-up (md) {
+            margin-left: 458px;
+            margin-top: -150px;
+        }
+    }
+    &__gap-12 {
+        margin-top: 1px;
+        margin-right: 21px;
+        @include media-breakpoint-up (sm) {
+            margin-top: 2px;
+            margin-right: 22px;
+        }
+        @include media-breakpoint-up (md) {
+            margin-right: 77px;
+            margin-top: -150px;
+        }
+    }
 }
