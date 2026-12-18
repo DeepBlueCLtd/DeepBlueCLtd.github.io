@@ -26,7 +26,7 @@ section:
       - paragraph: 'Targeted at a specific set of skills, SubTrack90 has been designed from the ground-up to build passive sonar skills amongst junior sonar operators.'
       - paragraph: 'This traditionally dry body of training has been gamified with an escalating set of challenges, each backed up by relevant contextual training. Leaderboards and reward challenges allow both peer competition and the ability for training staff to offer real rewards associated with focussed progress. The game is available for IOS, Android and modern web browsers (see below).'
       - paragraph: 'SubTrack ‘90 is 70% complete, just requiring funding support for artistry of the gaming interface, leaderboard functionality, and some of the training content.'
-      - paragraph: 'View the current alpha at  <a href="http://subtrack90.com/" class="primary-link">SubTrack90.com</a>'
+      - paragraph: 'Try the current alpha <a href="https://ianmayo.github.io/mustard/#/login" class="primary-link">here</a>.'
 
   - title: 'Serge<span>wargame</span>'
     id-nav: 'serge'
