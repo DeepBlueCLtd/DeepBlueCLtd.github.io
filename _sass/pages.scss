@@ -359,6 +359,13 @@
 
 
 //Freelancing page
+// The decorative pictures are absolutely positioned and bleed past the right
+// edge on narrow screens. Clip them so the page doesn't scroll sideways.
+// (overflow-x: clip, unlike hidden, doesn't cut off their vertical overhang.)
+.freelancing-section {
+    overflow-x: clip;
+}
+
 .freelancing-block {
     position: relative;
     margin-bottom: 7rem;
@@ -995,3 +1002,10 @@
     }
   }
   
+
+// Keep Ian's photo fully on screen on phones (it sat ~16px past the edge).
+.freelancing-pic-wrap.freelancing-pic-wrap--ian {
+    @include media-breakpoint-down (sm) {
+        right: 16px;
+    }
+}
