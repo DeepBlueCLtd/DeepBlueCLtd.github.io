@@ -27,22 +27,20 @@ jobs:
       # Needed on close too: the removal step pushes to gh-pages from a git checkout.
       - uses: actions/checkout@v4
 
+      # The templates build every link with relative_url, so setting baseurl to the
+      # preview folder makes the preview load this PR's own pages and assets.
+      - name: Set baseurl to the preview folder
+        if: github.event.action != 'closed'
+        run: |
+          sed -i -E "s#^baseurl:.*#baseurl: \"${PREVIEW_PATH%/}\"#" _config.yml
+          grep "^baseurl:" _config.yml
+
       - name: Build with Jekyll
         if: github.event.action != 'closed'
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
-
-      # The templates use root-relative links (e.g. /assets/css/styles.css) and
-      # ../assets/ links that only work at the site root. Point them at the preview
-      # folder so the preview shows this PR's files, not the live site's (or nothing).
-      - name: Rewrite links for preview path
-        if: github.event.action != 'closed'
-        run: |
-          sudo find _site -name '*.html' -exec sed -i -E \
-            -e "s#(href|src|srcset|action)=\"[[:space:]]*/([^/])#\1=\"${PREVIEW_PATH}\2#g" \
-            -e "s#(href|src|srcset)=\"(\.\./)+assets/#\1=\"${PREVIEW_PATH}assets/#g" {} +
 
       - name: Deploy or remove preview
         uses: rossjrw/pr-preview-action@v1
