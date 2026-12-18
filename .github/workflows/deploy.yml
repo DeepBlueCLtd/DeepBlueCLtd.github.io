@@ -1,0 +1,40 @@
+# Builds the site from master and publishes it to the gh-pages branch.
+# Requires Settings > Pages > Source: "Deploy from a branch", branch gh-pages, folder / (root).
+name: Deploy site
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Same builder (github-pages gem) that GitHub's classic Pages build uses.
+      - name: Build with Jekyll
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+
+      # Site is pre-built, so stop GitHub Pages running Jekyll over gh-pages again.
+      - name: Add .nojekyll
+        run: sudo touch _site/.nojekyll
+
+      - name: Publish to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: _site
+          branch: gh-pages
+          clean-exclude: pr-preview
+          force: false
