@@ -36,7 +36,7 @@ section:
     image_height: '325'
     text:
       - paragraph: '<b>Powerful, free, fast and intuitive.</b> The Debrief Maritime Analysis Tool accelerates maritime data analysis and reporting. Over thirty years of visionary development make it the first choice of effective analysts the world over.'
-      - paragraph: 'In 2025 we prototyped Debrief V4, &ldquo;Future Debrief&rdquo;, the next generation of the analysis tool.'
+      - paragraph: 'In 2025, 2026 and 2027 we are developing a series of Debrief prototypes. They explore the role of agentic support capabilities, plot management using the <a href="https://stacspec.org/" class="primary-link">STAC (SpatioTemporal Asset Catalog) standard</a>, and improved Target Motion Analysis algorithms, including Machine Learning trained on high volumes of synthetic track data.'
       - paragraph: 'Deep Blue C is pleased to offer a range of Debrief support options, from an ongoing support contract that will ensure your analysts maintain their momentum, to bespoke development contracts that enhance Debrief capabilities and allow fresh analysis perspectives or integration with third party systems.'
       - paragraph: '<a href="debrief-support" class="primary-link">Read More</a>'
 
