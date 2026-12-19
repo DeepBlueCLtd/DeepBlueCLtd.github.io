@@ -22,8 +22,8 @@ section:
     image_width: '603'
     image_height: '360'
     text:
-      - paragraph: 'In 2025 Deep Blue C delivered a prototype of the Albatross analysis tool to NATO Allied Maritime Command (MARCOM), in support of the Dynamic Mongoose and Dynamic Mariner exercise series.'
-      - paragraph: 'Albatross is a web-based tool for replaying and analysing maritime exercises. Analysts step through time, with tracks, sensor contacts and exercise areas shown together on a chart, so they can quickly reconstruct what happened and why.'
+      - paragraph: 'In 2025 Deep Blue C delivered a prototype Albatross replacement candidate to NATO Allied Maritime Command (MARCOM), in support of the Dynamic Mongoose and Dynamic Mariner exercise series.'
+      - paragraph: 'The Albatross replacement candidate is a web-based tool for replaying and analysing maritime exercises. Analysts step through time, with tracks, sensor contacts and exercise areas shown together on a chart, so they can quickly reconstruct what happened and why.'
 
   - title: 'Debrief <span>app</span>'
     id-nav: 'debrief'
