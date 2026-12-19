@@ -50,7 +50,7 @@ section:
     image_width: '354'
     image_height: '270'
     text:
-      - paragraph: 'Vault Asset Log is a web-based asset tracking and management application, delivered in 2022, with bespoke JSP 440 compliant business processes and reporting.'
+      - paragraph: 'Vault Asset Log is a web-based asset tracking and management application, developed from 2022 and delivered in 2024, with bespoke JSP 440 compliant business processes and reporting.'
       - paragraph: 'As part of the delivery, Deep Blue C migrated 200,000 records of historic transaction data covering over 25 years from a legacy Oracle system, so that the full history remains available to users.'
 
   - title: 'Pepys<span>app</span>'
