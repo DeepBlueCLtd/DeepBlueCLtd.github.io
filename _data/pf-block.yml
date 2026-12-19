@@ -4,10 +4,10 @@ section:
     img_first: false
     image: /assets/images/acoustic-training.jpg
     image_id: pf-section-img-9
-    image_x: '-150'
-    image_y: '-150'
-    image_width: '600'
-    image_height: '600'
+    image_x: '-10'
+    image_y: '0'
+    image_width: '342'
+    image_height: '270'
     text:
       - paragraph: 'Training is a growing part of our work. In 2026 Deep Blue C updated the course notes for Acoustic Analysis Training, helping analysts build the skills to interpret acoustic data.'
       - paragraph: 'In 2027 we are developing onboard professional training materials, including collective assessment, so that crews can keep their skills sharp while deployed.'
