@@ -92,3 +92,10 @@
     }
   }
 }
+// Inline SVG icons (replace the Font Awesome web font)
+.svg-icon {
+  display: inline-block;
+  height: 1em;
+  overflow: visible;
+  vertical-align: -0.125em;
+}

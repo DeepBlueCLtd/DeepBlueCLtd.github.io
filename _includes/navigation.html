@@ -14,19 +14,19 @@
             {% for item in site.data.navigation.nav %}
               <div class="nav-item">
                 <a href="{{ item.link | relative_url }}" id="{{ item.id }}"
-                {% if page.url == item.link %}style="color: #2E3690; font-weight: 500 ;" {% endif %} class="nav-link header-navbar__nav-link" >
+                {% if page.url == item.link %}style="color: #2E3690; font-weight: 500 ;" aria-current="page" {% endif %} class="nav-link header-navbar__nav-link" >
                   {{ item.name }}
                 </a>
               </div>
             {% endfor %}
 
-            <a href="mailto:support@DeepBlueC.com" class="btn d-block btn-light-outline header-navbar__button" >
+            <a href="{% include support-mailto.html %}" class="btn d-block btn-light-outline header-navbar__button" >
               Contact us
             </a>
 
             <div class="nav-item nav-item--search dropdown">
-                <a href="#" class="nav-link header-navbar__nav-link dropdown-toggle" id="headerNavlinkSearch" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  <i class="fas fa-search"></i>                 
+                <a href="#" class="nav-link header-navbar__nav-link dropdown-toggle" id="headerNavlinkSearch" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-label="Search this site">
+                  {% include icon.html name="search" %}                 
                 </a>                 
                 <div class="dropdown-menu dropdown-menu-right p-3" aria-labelledby="headerNavlinkSearch">
                     {% include form-search.html %}

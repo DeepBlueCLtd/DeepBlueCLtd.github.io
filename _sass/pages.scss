@@ -530,6 +530,7 @@
     }
 }
 .freelancing-pic {
+    object-fit: contain;
     max-width: 400px;
     height: auto;
     &--ian {
