@@ -22,8 +22,27 @@ url:  "https://deepbluecltd.github.io" # the base hostname & protocol for your s
 # Build settings
 markdown: kramdown
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
+
+# Keep the legacy GWT demos out of the sitemap (only the linked
+# gwtListEditor/GWTDiary.html page is listed).
+defaults:
+  - scope:
+      path: "CitAKiosk"
+    values:
+      sitemap: false
+  - scope:
+      path: "diaryEditor2"
+    values:
+      sitemap: false
+  - scope:
+      path: "gwtListEditor"
+    values:
+      sitemap: false
+  - scope:
+      path: "gwtListEditor/GWTDiary.html"
+    values:
+      sitemap: true
 sass:
     style: :compressed
 

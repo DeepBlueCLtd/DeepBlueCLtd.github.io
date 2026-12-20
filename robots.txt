@@ -1,0 +1,12 @@
+---
+layout: null
+sitemap: false
+---
+User-agent: *
+Disallow: /CitAKiosk/
+Disallow: /diaryEditor2/
+Allow: /gwtListEditor/GWTDiary.html
+Disallow: /gwtListEditor/
+Disallow: /pr-preview/
+
+Sitemap: {{ '/sitemap.xml' | absolute_url }}

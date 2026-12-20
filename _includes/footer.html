@@ -4,15 +4,15 @@
       <div class="footer-navbar">
         <div class="align-items-center d-flex flex-column flex-md-row justify-content-between">
           <div class="footer-navbar__logo--md">
-            <img src="{{ '/assets/images/dbc_logo_shallow_black.png' | relative_url }}" srcset="{{ '/assets/images/dbc_logo_shallow_black@2x.png' | relative_url }} 2x" alt="Deep Blue C" class="img-fluid">
+            <img src="{{ '/assets/images/dbc_logo_shallow_black.png' | relative_url }}" srcset="{{ '/assets/images/dbc_logo_shallow_black@2x.png' | relative_url }} 2x" alt="Deep Blue C" class="img-fluid" loading="lazy" width="137" height="41">
           </div>
           <div class="footer-navbar__logo--sm">
-            <a href="https://www.facebook.com/DeepBlueCLtd/" target="_blank" title="facebook" class="nav-socials__link nav-socials__link--facebook">
-              <i class="fab fa-facebook-f"></i>
+            <a href="https://www.facebook.com/DeepBlueCLtd/" target="_blank" rel="noopener" aria-label="Deep Blue C on Facebook (opens in a new tab)" class="nav-socials__link nav-socials__link--facebook">
+              {% include icon.html name="facebook" %}
             </a>
-            <img src="{{ '/assets/images/dbc_logo_compact_black.png' | relative_url }}" srcset="{{ '/assets/images/dbc_logo_compact_black@2x.png' | relative_url }} 2x" alt="Deep Blue C" class="img-fluid mr-3 ml-3" width="29" height="29">
-            <a href="https://www.linkedin.com/company/deep-blue-c-technologies-ltd" target="_blank" title="linkedin" class="nav-socials__link nav-socials__link--linkedin">
-              <i class="fab fa-linkedin-in"></i>
+            <img src="{{ '/assets/images/dbc_logo_compact_black.png' | relative_url }}" srcset="{{ '/assets/images/dbc_logo_compact_black@2x.png' | relative_url }} 2x" alt="Deep Blue C" class="img-fluid mr-3 ml-3" width="29" height="29" loading="lazy">
+            <a href="https://www.linkedin.com/company/deep-blue-c-technologies-ltd" target="_blank" rel="noopener" aria-label="Deep Blue C on LinkedIn (opens in a new tab)" class="nav-socials__link nav-socials__link--linkedin">
+              {% include icon.html name="linkedin" %}
             </a>
           </div>
           <div class="footer-navbar__navlist  d-md-inline-flex align-items-center">
@@ -22,7 +22,7 @@
                   {{ item.name }}
                 </a>
             {% endfor %}
-                <a href="mailto:support@DeepBlueC.com" class="btn btn-sm d-block btn-dark" >
+                <a href="{% include support-mailto.html %}" class="btn btn-sm d-block btn-dark" >
                   Contact us
                 </a>
           </div>
@@ -36,11 +36,11 @@
           All rights reserved.
         </div>
         <div class="footer-social--md" >
-          <a href="https://www.facebook.com/DeepBlueCLtd/" target="_blank" title="facebook" class="nav-socials__link nav-socials__link--facebook">
-            <i class="fab fa-facebook-f"></i>
+          <a href="https://www.facebook.com/DeepBlueCLtd/" target="_blank" rel="noopener" aria-label="Deep Blue C on Facebook (opens in a new tab)" class="nav-socials__link nav-socials__link--facebook">
+            {% include icon.html name="facebook" %}
           </a>
-          <a href="https://www.linkedin.com/company/deep-blue-c-technologies-ltd" target="_blank" title="linkedin" class="nav-socials__link nav-socials__link--linkedin">
-            <i class="fab fa-linkedin-in"></i>
+          <a href="https://www.linkedin.com/company/deep-blue-c-technologies-ltd" target="_blank" rel="noopener" aria-label="Deep Blue C on LinkedIn (opens in a new tab)" class="nav-socials__link nav-socials__link--linkedin">
+            {% include icon.html name="linkedin" %}
           </a>
         </div>
       </div>
