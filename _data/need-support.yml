@@ -23,7 +23,7 @@ block:
                 <path d="M28.0638 2.95177C26.8334 2.22781 25.3104 2.21452 24.0675 2.91689L5.11868 13.625C3.86472 14.3336 3.08857 15.6617 3.08662 17.102L3.05682 39.1769C3.05491 40.5973 3.80646 41.9123 5.03136 42.6316L24.2372 53.9095C25.4673 54.6318 26.989 54.6444 28.2309 53.9425L47.2318 43.2033C48.4881 42.4933 49.2646 41.1616 49.2637 39.7186L49.2502 17.7023C49.2493 16.2858 48.4994 14.9755 47.2786 14.2572L28.0638 2.95177Z" fill="#2E3690"/>
                 <path d="M28.44 26.54C29.52 26.8067 30.3467 27.2933 30.92 28C31.5067 28.6933 31.8 29.5333 31.8 30.52C31.8 31.36 31.5667 32.1467 31.1 32.88C30.6467 33.6 29.94 34.1867 28.98 34.64C28.02 35.0933 26.8267 35.32 25.4 35.32C24.4133 35.32 23.4267 35.2133 22.44 35C21.4667 34.7867 20.6133 34.4733 19.88 34.06L21.48 30.58C22.0533 30.9133 22.6667 31.1667 23.32 31.34C23.9867 31.5133 24.6267 31.6 25.24 31.6C25.7867 31.6 26.2267 31.5067 26.56 31.32C26.8933 31.1333 27.06 30.8667 27.06 30.52C27.06 29.88 26.5067 29.56 25.4 29.56H23.54V26.66L25.6 24.56H20.6V21H31.04V23.9L28.44 26.54Z" fill="white"/>
               </svg>'
-        text: 'Up to an agreed number days per month, typically delivered within two working days. It can take many days for an analyst to fully engage with the context of a trial/operation, to get into the mindset of the participants. Once broken this concentration can take many days to re-engage.'
+        text: 'Up to an agreed number of days per month, typically delivered within two working days. It can take many days for an analyst to fully engage with the context of a trial/operation, to get into the mindset of the participants. Once broken this concentration can take many days to re-engage.'
         title: 'Fast bug fix request processing'    
 
 

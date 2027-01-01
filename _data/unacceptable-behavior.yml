@@ -3,10 +3,10 @@ block:
     subtitle: 'The following behaviors are considered harassment and are unacceptable within our community:'
     list:
       
-      - text: 'Demeaning, discriminatory, or harassing behavior and speech, violence, threats of violence or violent language directed against another person.ces.'
+      - text: 'Demeaning, discriminatory, or harassing behavior and speech, violence, threats of violence or violent language directed against another person.'
         title: 'Unacceptable'
 
-      - text: 'Unwelcome sexual attention. This includes, sexualized comments or jokes; inappropriate touching, groping, and unwelcomed sexual advances.'
+      - text: 'Unwelcome sexual attention. This includes sexualized comments or jokes; inappropriate touching, groping, and unwelcomed sexual advances.'
         title: 'Unacceptable'
 
       - text: 'Inappropriate physical contact. You should have someone’s consent before touching them.'
