@@ -9,7 +9,7 @@ top:
     image_height: '385'
     text:
       - paragraph: 'Ian has studied and worked in the Marine Technology environment since 1987, and the defence domain since 1992. Back in 1990 he developed the predecessor to the modern electronic navigational chart as part of his Master of Philosophy research Degree from the University of Plymouth, UK.'
-      - paragraph: 'Since then he has worked on surface and submarine command systems, oceanographic support systems, and developed a range of tools related to the development, management and analysis of maritime exercises using both web and desktop technologies.  He also spent 10 years at the pointy end of the Royal Navy’s Fleet Lessons Management System (FLMS) from it’s inception in 2003 to porting the data to the UK’s defence-wide solution in 2013. Along the way he gave knowledge management and business process support to the rolling uniformed lessons management team, participating in (and presenting to) several international conferences.'
+      - paragraph: 'Since then he has worked on surface and submarine command systems, oceanographic support systems, and developed a range of tools related to the development, management and analysis of maritime exercises using both web and desktop technologies.  He also spent 10 years at the pointy end of the Royal Navy’s Fleet Lessons Management System (FLMS) from its inception in 2003 to porting the data to the UK’s defence-wide solution in 2013. Along the way he gave knowledge management and business process support to the rolling uniformed lessons management team, participating in (and presenting to) several international conferences.'
       - paragraph: 'Ian created Deep Blue C Technology Ltd (formerly known as PlanetMayo Ltd) in 2000 to allow him to undertake larger challenges, and solve interesting problems across a wider market using a rich network of trusted partners.'
     team:
       - title: 'Saul Hidalgo'
@@ -34,7 +34,7 @@ top:
         image_height: '750'
         text:
           - paragraph: 'Ayesha graduated as an electronics engineer and spent time in psychological testing, mobile phone carrier aggregation, metrics, and security. She was on the founding engineering team of Athena Security, which was later acquired by a US based security company.'
-          - paragraph: 'Ayesha’s made significant contributions to the user interface of Debrief and Debrief Lite, particularly in spearheaded the move to Flamingo Ribbon for the Menus and Toolbars in Debrief Lite.'
+          - paragraph: 'Ayesha’s made significant contributions to the user interface of Debrief and Debrief Lite, particularly in spearheading the move to Flamingo Ribbon for the Menus and Toolbars in Debrief Lite.'
      
       - title: 'Helen Ayele'
         subtitle: 'QA specialist since 2018'
